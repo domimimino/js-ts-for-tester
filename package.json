@@ -1,0 +1,17 @@
+{
+  "name": "js-ts-for-tester",
+  "version": "1.0.0",
+  "description": "Project to learn basic Javascript, Typescript for testers",
+  "main": "index.js",
+  "scripts": {
+    "hello": "node lesson-01-install/hello.js",
+    "info": "node lesson-01-install/info.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
