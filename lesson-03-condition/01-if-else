@@ -1,0 +1,19 @@
+const mau = "xanh";
+
+if (mau === "xanh") {
+    console.log("Đi tiếp!");
+} else if (mau === "Đỏ") {
+    console.log("Dừng lại!")
+} else if (mau === "Vàng") { //nếu chỉ kiểm tra 3 màu xanh, đỏ, vàng thì chỉ cần else tại vàng
+    console.log("Chạy chậm.")
+} else {
+    console.log("Chạy từ từ và quan sát.")
+}
+console.log("==============================")
+const gioiTinh = "Nu";
+const tuoi = 18;
+if (gioiTinh === "Nam" || tuoi >= 18) {
+    console.log("Khám nghĩa vụ")
+} else {
+    console.log("Không hợp lệ.")
+}
