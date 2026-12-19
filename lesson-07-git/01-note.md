@@ -17,3 +17,5 @@ index 7c05e77..b122ec8 100644
 -- git status: xem trạng thái
 +- git status: xem trạng thái trước và sau mỗi lệnh
 +- git add: chọn thay đổi đưa vào commit
+
+đừng gõ git restore . khi chưa xem git diff.
