@@ -51,8 +51,8 @@ class ForgotPasswordPage extends BasePage {
         this.confirmButtonName = 'Confirm';
     }
     requestEmailAddress(email = 'misha@gmail.com'){
-        console.log(`Điền ${email} vào ô ${this.emailLabel}`);
-        console.log(`Bấm nút ${this.confirmButtonName}`);
+        console.log(`  Điền ${email} vào ô ${this.emailLabel}`);
+        console.log(`  Bấm nút ${this.confirmButtonName}`);
     }
 }
 
