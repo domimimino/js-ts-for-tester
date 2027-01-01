@@ -42,4 +42,3 @@ const loginPage = new LoginPage();
 loginPage.open();
 const email = 'admin@example.com';
 loginPage.login(email);
-console.log(`Email hợp lệ: ${email.includes('@') ? 'PASS' : 'FAIL'}`);
