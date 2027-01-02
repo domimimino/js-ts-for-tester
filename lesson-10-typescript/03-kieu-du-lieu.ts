@@ -12,6 +12,6 @@ isHeadless = false;
 console.log(baseUrl + loginPath, retryCount, isHeadless, timeout);
 
 // ----- Dòng lỗi cố ý: xem lỗi xong thì xoá -----
-timeout = '60 giây';
-retryCount = true;
-console.log(timeout, retryCount);
+// timeout = '60 giây';
+// retryCount = true;
+// console.log(timeout, retryCount);

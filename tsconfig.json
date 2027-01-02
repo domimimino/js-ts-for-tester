@@ -5,7 +5,7 @@
     "strict": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
+    "verbatimModuleSyntax": false,
     "types": ["node"]
   },
   "include": ["lesson-10-typescript"]

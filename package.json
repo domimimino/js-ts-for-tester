@@ -10,12 +10,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
     "typescript": "^7.1.2"
   }
 }
