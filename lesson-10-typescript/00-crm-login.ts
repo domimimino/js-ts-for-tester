@@ -1,5 +1,5 @@
 import LoginPage from './pages/LoginPage.ts';
-import type { LoginData, User } from './types.ts';
+import type { LoginData, User } from './00-types.ts';
 
 const users: User[] = [
   { email: 'admin@example.com', role: 'admin', loginPath: '/admin/authentication' },
