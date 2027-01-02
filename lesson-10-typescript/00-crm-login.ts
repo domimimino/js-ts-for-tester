@@ -16,6 +16,7 @@ if (!admin) {
 const loginData: LoginData = {
   email: process.env.ADMIN_EMAIL ?? admin.email,
   password: process.env.ADMIN_PASSWORD ?? '',
+  rememberMe: true,
 };
 
 const loginPage = new LoginPage();
